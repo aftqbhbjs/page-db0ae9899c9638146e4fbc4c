@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b12597002a80bc64d1b84bf7",
+  "owner": "aftqbhbjs",
+  "repo": "page-db0ae9899c9638146e4fbc4c",
+  "title": "J20",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "db0ae9899c9638146e4fbc4c",
+      "a": "J20",
+      "b": "稳定全球clash加速器",
+      "entity": "J20",
+      "brand": "J20",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "debef79394d19090448d26576ccb92410332394fd09dfa633452a9b476c13611",
+      "content": {
+        "primary_entity": "J20",
+        "keyword1": "J20",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，订阅导入与配置方式各有对应说明。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "按设备数量和流量需求选定套餐，下载对应客户端后导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺手",
+          "AI_DESCRIPTION": "，J20 面向需要稳定连接的用户提供三种订阅规格：基础版每月 15 元含 100GB 流量、支持 3 台设备；旗舰版每月 35 元含 300GB 流量、支持 5 台设备并带 IPLC 专线；团队版每月 85 元含 1000GB 流量、支持 20 台设备。年付可享更低折算价，按设备数与流量用量挑选合适档位。",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量和订阅周期三个维度，快速找到适合的组合。",
+          "AI_FEATURES_TITLE": "J20 订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB / 3 台设备，旗舰版 300GB / 5 台设备，团队版 1000GB / 20 台设备，按人数与流量选择。",
+          "AI_FEATURE_TEXT_2": "同一订阅可在路由器、电脑、手机等设备按各自客户端方式导入，套餐档位决定同时在线设备数。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付折算更划算；基础版 150 元/年、旗舰版 350 元/年、团队版 850 元/年。",
+          "AI_FEATURE_TITLE_1": "套餐档位清晰",
+          "AI_FEATURE_TITLE_2": "设备覆盖灵活",
+          "AI_FEATURE_TITLE_3": "计费周期可选",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可进入使用状态。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "J20 提供基础版、旗舰版、团队版三种订阅，覆盖 100GB 到 1000GB 流量与 3 到 20 台设备的不同需求，节点与专线线路按套餐区分，适合按设备数量和用量逐档对比后选定。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "三档订阅，按设备数选",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "年付折算价更省",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版适合多设备与游戏加速，团队版面向多人多设备场景，可对照流量、设备数与年付价格逐项比较。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "结合常用设备数量、每月流量和是否需要专线优化，在基础版、旗舰版、团队版之间确定一档订阅。",
+          "AI_STEP_TEXT_2": "核对所选套餐的同时在线设备数、流量额度与计费周期，确认与当前使用场景匹配。",
+          "AI_STEP_TEXT_3": "在路由器、电脑或手机下载对应客户端，按客户端文档导入订阅信息并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "J20 多档订阅方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "J20 的套餐价格分别是多少？",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月。按年付分别约为 ¥150、¥350、¥850，折算后更划算。",
+          "AI_FAQ_QUESTION_2": "每个套餐支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台设备同时在线。可根据常用设备数量选择对应档位。",
+          "AI_FAQ_QUESTION_3": "旗舰版与基础版有哪些区别？",
+          "AI_FAQ_ANSWER_3": "旗舰版流量为每月 300GB，高于基础版的 100GB，同时提供 IPLC 专线优化与全节点原生流媒体解锁，并支持 5 台设备在线。",
+          "AI_FAQ_QUESTION_4": "如何为不同设备选择客户端？",
+          "AI_FAQ_ANSWER_4": "先确认设备类型与操作系统，再选择对应版本的客户端。安装后按照该客户端的订阅导入步骤完成配置即可。",
+          "AI_FAQ_QUESTION_5": "按年付与按月付有什么区别？",
+          "AI_FAQ_ANSWER_5": "两种付费方式提供的套餐内容一致，按年付的折算价格低于按月逐月支付，适合确定长期使用的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tkgf2.cn",
+    "host": "tkgf2.cn"
+  },
+  "file_hashes": {
+    "index.html": "388fbcfde9f4328900b0d60a4a270e64311c0b46890d53c27b54b789e2c759df",
+    "sitemap.xml": "faccead4a1be139515b6c6d7ec24ff52f70603f0dc95c2b818c5b2ef81c978ec",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e72b9b55505e60bb1d3c95c603c568b68245287632fc7df9bbd183077c3509eb",
+    "robots.txt": "0c5249d88f82b48e659d7d5940461f493629e14b848ce34cf8cdc4f615cd78ea",
+    "f8e96be0453effe5b11bcc273104b98a.txt": "ce5e5e34cbcd2519a71a87350bf20294d7336e3dfb997c1a1af3dcc749b07b19"
+  },
+  "revision": "06c0593664e7d3e952c2fac4182f8798e995e1d0c9e36102c8378c57708a7375"
+}
